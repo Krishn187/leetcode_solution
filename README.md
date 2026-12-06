@@ -240,11 +240,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/Krishn187/leetcode_solution/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/Krishn187/leetcode_solution/tree/master/0200-number-of-islands) |
+| [0404-sum-of-left-leaves](https://github.com/Krishn187/leetcode_solution/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/Krishn187/leetcode_solution/tree/master/0463-island-perimeter) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Krishn187/leetcode_solution/tree/master/0200-number-of-islands) |
+| [0404-sum-of-left-leaves](https://github.com/Krishn187/leetcode_solution/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/Krishn187/leetcode_solution/tree/master/0463-island-perimeter) |
 ## Union-Find
 |  |
@@ -296,4 +298,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/Krishn187/leetcode_solution/tree/master/1025-divisor-game) |
+## Tree
+|  |
+| ------- |
+| [0404-sum-of-left-leaves](https://github.com/Krishn187/leetcode_solution/tree/master/0404-sum-of-left-leaves) |
+## Binary Tree
+|  |
+| ------- |
+| [0404-sum-of-left-leaves](https://github.com/Krishn187/leetcode_solution/tree/master/0404-sum-of-left-leaves) |
 <!---LeetCode Topics End-->
